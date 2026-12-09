@@ -55,15 +55,4 @@ src/main/java/
    - `2` para listar os produtos
    - `Sair` para encerrar
 
-## Status
 
-Em desenvolvimento. Próximos passos:
-
-- Salvar o produto no arquivo ao cadastrar
-- Validar as entradas do usuário
-- Adicionar edição e remoção de produtos (CRUD completo)
-
-## Autor
-
-**Marcos Silva Lima**
-GitHub: [@maarcoxsl](https://github.com/maarcoxsl)
