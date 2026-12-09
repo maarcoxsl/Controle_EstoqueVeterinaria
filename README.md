@@ -31,4 +31,39 @@ src/main/java/
 
 ## Como executar
 
+## Como executar
+
 1. Clone o repositório:
+   ```bash
+   git clone https://github.com/maarcoxsl/Controle_EstoqueVeterinaria.git
+   cd Controle_EstoqueVeterinaria
+   ```
+2. Compile o projeto:
+   ```bash
+   mvn compile
+   ```
+3. Execute a classe `Menu` pela sua IDE (por exemplo, IntelliJ IDEA).
+
+> O projeto usa `void main()` sem declaração de classe, recurso que exige uma versão recente do Java (21 ou superior, com preview habilitado). Confira a versão configurada no `pom.xml`.
+
+## Como usar
+
+1. Informe nome, idade, cargo e código de acesso.
+2. Informe o CEP da loja para consultar o endereço.
+3. No menu, digite:
+   - `1` para cadastrar um produto
+   - `2` para listar os produtos
+   - `Sair` para encerrar
+
+## Status
+
+Em desenvolvimento. Próximos passos:
+
+- Salvar o produto no arquivo ao cadastrar
+- Validar as entradas do usuário
+- Adicionar edição e remoção de produtos (CRUD completo)
+
+## Autor
+
+**Marcos Silva Lima**
+GitHub: [@maarcoxsl](https://github.com/maarcoxsl)
