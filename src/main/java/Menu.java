@@ -3,7 +3,7 @@ import java.util.Scanner;
 import java.util.concurrent.ExecutionException;
 
 public class Menu {
-    void main() {
+    void main() throws IOException {
         var entradaUsuario = new Scanner(System.in);
         var chamarApi = new ApiCep();
         gestor gestor = new gestor();
@@ -25,7 +25,7 @@ public class Menu {
         try {
             cep = chamarApi.GetCep(entradaUsuario.next());
 
-        } catch (InterruptedException | ExecutionException e) {
+        } catch (InterruptedException | IOException e) {
             throw new RuntimeException(e);
         }
 
