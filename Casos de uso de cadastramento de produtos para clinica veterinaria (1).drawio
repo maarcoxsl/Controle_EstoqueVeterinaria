@@ -1,0 +1,48 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36">
+  <diagram name="Página-1" id="UDFsI_1ejnNw47FWkqoM">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="uNt4PUnRikZMGEWh04XR-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="400" width="520" x="139" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="VAcYgDrP92OVc4m_Dar1-30" edge="1" parent="1" source="VAcYgDrP92OVc4m_Dar1-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;" target="VAcYgDrP92OVc4m_Dar1-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VAcYgDrP92OVc4m_Dar1-31" edge="1" parent="1" source="VAcYgDrP92OVc4m_Dar1-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" target="VAcYgDrP92OVc4m_Dar1-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="VAcYgDrP92OVc4m_Dar1-32" edge="1" parent="1" source="VAcYgDrP92OVc4m_Dar1-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" target="VAcYgDrP92OVc4m_Dar1-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Qbh7zJUdDvce19OtLfIY-3" edge="1" parent="1" source="VAcYgDrP92OVc4m_Dar1-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;defaultLabelBackgroundColor=page;startArrow=open;startFill=0;endArrow=open;endFill=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="VAcYgDrP92OVc4m_Dar1-29">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VAcYgDrP92OVc4m_Dar1-12" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Actor" vertex="1">
+          <mxGeometry height="110" width="60" x="50" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="VAcYgDrP92OVc4m_Dar1-15" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="UC01 - Cadastrar Suas informações para cadastro" vertex="1">
+          <mxGeometry height="80" width="189.25" x="298" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="VAcYgDrP92OVc4m_Dar1-16" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="UC02 - Forecer Informações da empresa" vertex="1">
+          <mxGeometry height="80" width="191.75" x="295.5" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="VAcYgDrP92OVc4m_Dar1-17" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="UC03 - Cadastrar Produtos" vertex="1">
+          <mxGeometry height="80" width="191.75" x="298" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="VAcYgDrP92OVc4m_Dar1-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;Funcionario&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="110" x="20" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="VAcYgDrP92OVc4m_Dar1-29" parent="1" style="ellipse;shape=doubleEllipse;whiteSpace=wrap;html=1;" value="UC04 -Visualizar Produtos" vertex="1">
+          <mxGeometry height="60" width="202" x="298" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="Qbh7zJUdDvce19OtLfIY-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Cadastramentos de Produtos veterinarios" vertex="1">
+          <mxGeometry height="80" width="241" x="279" y="-50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
