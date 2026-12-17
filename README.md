@@ -55,8 +55,42 @@ src/main/java/
    - `2` para listar os produtos
    - `Sair` para encerrar
    - Para abrir os diagramas, basta baixar o projeto e entrar na pasta compactada. Obs: os arquivos .drawio só é possivel visualizar pelo propio draw.io
-   - Ou acesse os seguintes links:
+   - Ou veja a seguir:
+   - 1 Diagrama de classes
    - <img width="742" height="614" alt="image" src="https://github.com/user-attachments/assets/45673d6b-91e4-4cbe-a36b-05ea460eb280" />
+   - 2 Casos de uso
+   - <img width="640" height="461" alt="image" src="https://github.com/user-attachments/assets/5bc8a3ab-3ca2-4c51-a714-26463656179e" />
+
+   
+## Listagem de requisitos do software
+**ESCOLA SUPERIOR DE TECNOLOGIA**
+
+**GRADUAÇÃO EM ENGENHARIA DE SOFTWARE**
+
+ **TESTE DE PERFORMANCE:** 
+
+**ALUNO: Marcos Silva Lima**
+
+**E-MAIL:**
+
+**marcos.slima@al.infnet.edu.br**
+
+TP Projeto de bloco
+
+O sistema de cadastro de alunos.
+
+O sistema de cadastro  de produtos para a clínica veterinária busca facilitar o agendamento de consultas, além de registrar informações de clientes ele será criado não para atender os clientes, mas, funcionários e os proprietários, permitindo agendamento de consultas mais simplificadas e organizadas, tornando um trabalho mais automatizado.
+
+Requisitos do software :
+
+- RF01 \- O usuário poderá se cadastrar no sistema,fornecendo as informações iniciais necessárias descrevendo informações como, idade, função etc.
+
+- RF02 \- O usuário terá como cadastrar produtos da clínica em que trabalha, sendo em, quantidade,nome e se for necessário: preço.  
+    
+- RF03 \- Será possível que o usuário consiga ver o que foi  mantido permanentemente através de uma implementação de persistência de dados.  
+    
+- RF04 \- Mesmo que seja funcionário é necessário que seja maior de 18 anos.
+
 
 
 
