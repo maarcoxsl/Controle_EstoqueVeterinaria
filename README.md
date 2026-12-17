@@ -55,5 +55,8 @@ src/main/java/
    - `2` para listar os produtos
    - `Sair` para encerrar
    - Para abrir os diagramas, basta baixar o projeto e entrar na pasta compactada. Obs: os arquivos .drawio só é possivel visualizar pelo propio draw.io
+   - Ou acesse os seguintes links:
+   - <img width="742" height="614" alt="image" src="https://github.com/user-attachments/assets/45673d6b-91e4-4cbe-a36b-05ea460eb280" />
+
 
 
