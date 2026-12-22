@@ -98,5 +98,37 @@ Requisitos do software :
 ## Requisitos nao funcionais 
  - RNF01 - Os produtos devem ser salvos em arquivo, permanecendo disponíveis depois que o sistema for encerrado.
 
+# Dicionário de Dados
+
+## Gestor (classe `gestor`)
+
+| Campo | Tipo | Obrigatório | Descrição | Regra |
+|---|---|---|---|---|
+| nomeGestor | String | Sim | Nome do funcionário | Texto livre |
+| idadeGestor | int | Sim | Idade em anos | De 19 a 98 |
+| cargo | String | Sim | Função na clínica | Igual a "estoquista" |
+| cep | String | Sim | CEP registrado | Valor fixo "25223410" |
+
+## Dados de entrada
+
+| Campo | Tipo | Obrigatório | Descrição | Regra |
+|---|---|---|---|---|
+| codigoAcesso | String | Sim | Código de acesso ao estoque | Igual ao CEP registrado |
+| cep | String | Sim | CEP da loja | Consultado na API ViaCEP |
+
+## Produto (classe `Produto`)
+
+| Campo | Tipo | Obrigatório | Descrição | Regra |
+|---|---|---|---|---|
+| nome | String | Sim | Nome do produto | Texto livre |
+| quantidade | String | Sim | Quantidade em estoque | Zero ou mais |
+| preco | String | Não | Preço do produto | Zero ou mais |
+
+## Persistência
+
+- **Arquivo:** `produtos.csv`
+- **Codificação:** UTF-8
+- **Separador:** `;`
+- **Cabeçalho:** `nome;quantidade;preco`
 
 
