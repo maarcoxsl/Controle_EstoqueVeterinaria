@@ -83,14 +83,20 @@ O sistema de cadastro  de produtos para a clínica veterinária busca facilitar 
 
 Requisitos do software :
 
-- RF01 \- O usuário poderá se cadastrar no sistema,fornecendo as informações iniciais necessárias descrevendo informações como, idade, função etc.
+- RF01 - O usuário deve poder informar seus dados (nome, idade e cargo).
+- RF02 - O usuário deve poder informar o código de acesso.
+- RF03 - O usuário deve poder informar o CEP da loja.
+- RF04 - O usuário deve poder cadastrar um produto (nome, quantidade e preço opcional).
+- RF05 - O usuário deve poder listar os produtos cadastrados.
+- RF06 - O usuário deve poder encerrar o sistema.
 
-- RF02 \- O usuário terá como cadastrar produtos da clínica em que trabalha, sendo em, quantidade,nome e se for necessário: preço.  
-    
-- RF03 \- Será possível que o usuário consiga ver o que foi  mantido permanentemente através de uma implementação de persistência de dados.  
-    
-- RF04 \- Mesmo que seja funcionário é necessário que seja maior de 18 anos.
+  ## Regras de negocio
+ -  RN01 - O usuário deve ser maior de 18 anos.
+ - RN02 - Apenas o cargo "estoquista" pode acessar o estoque.
+ -  RN03 - O código de acesso deve ser igual ao CEP registrado.
 
+## Requisitos nao funcionais 
+ - RNF01 - Os produtos devem ser salvos em arquivo, permanecendo disponíveis depois que o sistema for encerrado.
 
 
 
