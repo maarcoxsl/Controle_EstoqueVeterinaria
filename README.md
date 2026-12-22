@@ -130,5 +130,7 @@ Requisitos do software :
 - **Codificação:** UTF-8
 - **Separador:** `;`
 - **Cabeçalho:** `nome;quantidade;preco`
+  ## Inserção de diagrama de sequencia disponivel em até 18 horas  ...
+  Obs : todas informações inseridas podem sofrer alteração !!
 
 
